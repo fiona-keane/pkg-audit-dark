@@ -1,0 +1,6 @@
+# fiona-keane/pkg-audit-dark
+node_modules/
+dist/
+.DS_Store
+*.bak
+build/
